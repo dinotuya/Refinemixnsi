@@ -1,0 +1,1 @@
+document.getElementById('accept-btn').onclick = function() { document.cookie = 'userConsent=true; path=/'; document.getElementById('cookie-consent-bar').style.display = 'none'; }; document.getElementById('cancel-btn').onclick = function() { document.getElementById('cookie-consent-bar').style.display = 'none'; };
